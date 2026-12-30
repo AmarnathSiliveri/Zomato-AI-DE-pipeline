@@ -1,0 +1,14 @@
+# Copy this file to profiles.yml and fill in your Snowflake credentials.
+zomato:
+  outputs:
+    dev:
+      account: <your_snowflake_account>
+      database: ZOMATO
+      password: <your_snowflake_password>
+      role: DBT_ROLE
+      schema: STAGING
+      threads: 8
+      type: snowflake
+      user: <your_snowflake_user>
+      warehouse: ZOMATO_WH
+  target: dev

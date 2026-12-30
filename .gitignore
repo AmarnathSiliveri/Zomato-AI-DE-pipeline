@@ -1,0 +1,36 @@
+# Credentials & Environment Variables (keep local only)
+cred.txt
+.env
+.env.*
+!.env.example
+zomato/profiles.yml
+
+# Virtual Environments
+.zomatovenv/
+venv/
+.venv/
+
+# Large Raw Data & Generated Embeddings
+data/
+*.parquet
+*.csv
+*.xlsx
+*.zip
+
+# Logs & dbt Build Artifacts
+logs/
+airflow/logs/
+zomato/logs/
+zomato/target/
+zomato/dbt_packages/
+zomato/.user.yml
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
